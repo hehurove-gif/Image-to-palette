@@ -33,4 +33,4 @@ Cada push a la rama principal despliega solo.
 1. En Cloudflare → Worker `image-to-palette` → Settings → Build: Deploy command `npx wrangler deploy -c wrangler.domain.jsonc`.
 2. Lanza un nuevo despliegue. La ruta `hetor.dev/tools/palette*` tiene prioridad sobre el Worker de Hetor.
 
-No hace falta variable de base: la página no usa rutas absolutas.
+No necesitas configurar variables de entorno: la página no usa rutas absolutas.
