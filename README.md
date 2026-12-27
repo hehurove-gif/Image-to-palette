@@ -14,6 +14,7 @@ Todo el procesamiento se realiza localmente en el navegador; no se necesita inst
 - Se agrupan los píxeles en el espacio de color OKLab (más cercano a cómo percibimos el color).
 - Los bordes pesan menos que las zonas lisas, así las líneas finas y el texto cuentan sin que las mezclas del suavizado se cuelen en la paleta.
 - El blanco y los colores casi blancos también forman parte de la paleta. Solo se ignora la transparencia.
+- Con la casilla **Ignorar fondo** se descarta el fondo liso conectado a los bordes de la imagen. Las zonas de fondo encerradas por el dibujo se conservan.
 - Los colores casi idénticos se fusionan: si la imagen solo tiene 3 colores distintos, verás 3 y no 5 repetidos.
 - Los degradados suaves se detectan aparte y la paleta se reparte de un extremo al otro.
 - El archivo `.ASE` (Adobe Swatch Exchange) abre en Photoshop, Illustrator, InDesign y Affinity.
