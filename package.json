@@ -1,5 +1,6 @@
 {
   "name": "image-to-palette",
+  "license": "MIT",
   "version": "1.0.0",
   "private": true,
   "description": "Matiz: paletas de color a partir de una imagen. Sitio estático de un solo archivo (public/index.html).",
